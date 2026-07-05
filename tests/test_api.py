@@ -6,6 +6,7 @@ import base64
 import json
 import time
 from unittest.mock import AsyncMock, MagicMock
+from urllib.parse import urlparse
 
 import pytest
 
@@ -1124,7 +1125,7 @@ async def test_client_cookie_only_sent_to_clerk() -> None:
             cookie_urls.append(url)
         mock_resp = AsyncMock()
         mock_resp.status = 200
-        if "clerk.suno.com" in url:
+        if urlparse(url).hostname == "clerk.suno.com":
             mock_resp.json = AsyncMock(
                 return_value={
                     "response": {
@@ -1157,7 +1158,7 @@ async def test_client_cookie_only_sent_to_clerk() -> None:
     await client.get_feed(0)
 
     for url in cookie_urls:
-        assert "clerk.suno.com" in url, f"Cookie was sent to non-Clerk URL: {url}"
+        assert urlparse(url).hostname == "clerk.suno.com", f"Cookie was sent to non-Clerk URL: {url}"
 
 
 # ── T9: get_wav_url ─────────────────────────────────────────────────
