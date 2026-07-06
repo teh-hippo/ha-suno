@@ -1,6 +1,39 @@
 # CHANGELOG
 
 
+## v6.4.1 (2026-07-06)
+
+### Build System
+
+- **deps**: Pin hub reusable workflows to v2
+  ([`e992d78`](https://github.com/teh-hippo/ha-suno/commit/e992d78d96de7db5f7ce0d451e25673b9e125cbb))
+
+### Chores
+
+- **deps**: Lock file maintenance
+  ([`a7fccab`](https://github.com/teh-hippo/ha-suno/commit/a7fccabddf4d2b0bda194a006da6a7eba6171070))
+
+- **deps**: Lock file maintenance
+  ([`f749571`](https://github.com/teh-hippo/ha-suno/commit/f7495714f526558d461decad1e6c9743d3ab2f97))
+
+- **deps**: Update actions/checkout action to v7
+  ([`c083db8`](https://github.com/teh-hippo/ha-suno/commit/c083db8c26fac086970a20372af3ae8df9f60a6a))
+
+- **deps**: Update mcr.microsoft.com/devcontainers/python:3.14 docker digest to 1c3a630
+  ([`f01bab2`](https://github.com/teh-hippo/ha-suno/commit/f01bab2c57dfca39a5dc67053c74d98dc34992e7))
+
+- **deps**: Update python-semantic-release/python-semantic-release digest to 37a30a7
+  ([`7b716a6`](https://github.com/teh-hippo/ha-suno/commit/7b716a6e3cd420c9fbfe5e8154d144d67a0c7dd5))
+
+- **renovate**: Extend base preset directly (retire weekly slot)
+  ([`8d09663`](https://github.com/teh-hippo/ha-suno/commit/8d09663a4c4193b9f6d4b6759122f18f9c0ed0fc))
+
+### Testing
+
+- Compare parsed hostname in Clerk cookie isolation test
+  ([`6c0f92f`](https://github.com/teh-hippo/ha-suno/commit/6c0f92fd5146c1f5108eae42147b301b83bfdc96))
+
+
 ## v6.4.0 (2026-06-27)
 
 ### Bug Fixes
