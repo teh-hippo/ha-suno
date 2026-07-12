@@ -1,5 +1,8 @@
 # ha-suno
 
+> **Archived:** This Home Assistant integration is no longer maintained. Switch to
+> [rs-suno](https://github.com/teh-hippo/rs-suno) for actively maintained Suno tooling.
+
 Suno.ai integration for Home Assistant. Browse and play your Suno music library through any HA media player.
 
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
