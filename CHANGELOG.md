@@ -1,6 +1,48 @@
 # CHANGELOG
 
 
+## v6.4.2 (2026-07-12)
+
+### Bug Fixes
+
+- Archive Home Assistant integration
+  ([`9bcbe6d`](https://github.com/teh-hippo/ha-suno/commit/9bcbe6d0f95f9e32377b060936b25ee9101f97c6))
+
+### Chores
+
+- **deps**: Lock file maintenance
+  ([`7c6e3a9`](https://github.com/teh-hippo/ha-suno/commit/7c6e3a9c5bb1f68d3a1dca383860168194b349d9))
+
+- **deps**: Lock file maintenance
+  ([`5941861`](https://github.com/teh-hippo/ha-suno/commit/594186197ddbb48a9cb70e6ee93ec3bf86725e32))
+
+- **deps**: Lock file maintenance
+  ([`a638635`](https://github.com/teh-hippo/ha-suno/commit/a638635099cfe46ad639965cbe22dba89ae4c308))
+
+- **deps**: Lock file maintenance
+  ([`fca3936`](https://github.com/teh-hippo/ha-suno/commit/fca39361473c6bf02289c9ed155f2a407fda0afe))
+
+- **deps**: Lock file maintenance
+  ([`d499dfa`](https://github.com/teh-hippo/ha-suno/commit/d499dfa1a91e4388ba3a37129b913f6db697cecd))
+
+- **deps**: Update astral-sh/setup-uv action to v8.3.0
+  ([`a0f500c`](https://github.com/teh-hippo/ha-suno/commit/a0f500cc31e0514d08cec9ba68ec0017460de187))
+
+- **deps**: Update astral-sh/setup-uv action to v8.3.1
+  ([`bd76cc4`](https://github.com/teh-hippo/ha-suno/commit/bd76cc443354f8d7e70334adef1dd6dbf53b517a))
+
+- **deps**: Update astral-sh/setup-uv action to v8.3.2
+  ([`7b41ef9`](https://github.com/teh-hippo/ha-suno/commit/7b41ef9e1e6e5366c6d416b0c64ca8e80d3ed3e5))
+
+- **deps**: Update python-semantic-release/python-semantic-release digest to 39dd205
+  ([`9b06a9b`](https://github.com/teh-hippo/ha-suno/commit/9b06a9b7751e94d7ccd402ef2bc3c7eebe2c8d73))
+
+### Continuous Integration
+
+- Remove CodeQL advanced workflow in favour of default setup
+  ([`2ac1cec`](https://github.com/teh-hippo/ha-suno/commit/2ac1cec9e3453b6e94d1408c3cc49e947ddae5f9))
+
+
 ## v6.4.1 (2026-07-06)
 
 ### Build System
